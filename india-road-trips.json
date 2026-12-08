@@ -1,0 +1,881 @@
+[
+  {
+    "slug": "mumbai-to-goa",
+    "origin": "Mumbai",
+    "destination": "Goa",
+    "distance_km": 590,
+    "drive_hours": "10 - 12 Hours",
+    "highway": "NH 48 via Pune & Kolhapur / NH 66 Konkan Coastal Highway",
+    "recommended_days": "4 - 5 Days",
+    "estimated_one_way_toll_inr": 1050,
+    "estimated_budget_inr": "₹8,500 - ₹18,000",
+    "best_time": "October to March",
+    "pitstops": [
+      "Lonavala",
+      "Satara",
+      "Kolhapur",
+      "Amboli Ghat",
+      "Sawantwadi"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/mumbai-to-goa"
+  },
+  {
+    "slug": "delhi-to-manali",
+    "origin": "Delhi",
+    "destination": "Manali",
+    "distance_km": 535,
+    "drive_hours": "11 - 13 Hours",
+    "highway": "NH 44 via Murthal, Chandigarh & NH 154 Kiratpur-Manali Four-Lane",
+    "recommended_days": "4 - 5 Days",
+    "estimated_one_way_toll_inr": 1180,
+    "estimated_budget_inr": "₹10,000 - ₹22,000",
+    "best_time": "March to June & December to February (Snow)",
+    "pitstops": [
+      "Murthal Dhabas",
+      "Chandigarh",
+      "Bilaspur",
+      "Mandi",
+      "Kullu"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/delhi-to-manali"
+  },
+  {
+    "slug": "bengaluru-to-coorg",
+    "origin": "Bengaluru",
+    "destination": "Coorg (Madikeri)",
+    "distance_km": 265,
+    "drive_hours": "5.5 - 6.5 Hours",
+    "highway": "Bengaluru-Mysuru Expressway (NH 275) via Kushalnagar",
+    "recommended_days": "3 Days",
+    "estimated_one_way_toll_inr": 490,
+    "estimated_budget_inr": "₹6,000 - ₹14,000",
+    "best_time": "October to March",
+    "pitstops": [
+      "Bidadi Thatte Idli",
+      "Channapatna",
+      "Mysuru Ring Road",
+      "Namdroling Monastery (Bylakuppe)",
+      "Kushalnagar"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/bengaluru-to-coorg"
+  },
+  {
+    "slug": "ahmedabad-to-udaipur",
+    "origin": "Ahmedabad",
+    "destination": "Udaipur",
+    "distance_km": 260,
+    "drive_hours": "4.5 - 5.5 Hours",
+    "highway": "NH 48 Six-Lane Expressway via Himmatnagar & Shamlaji",
+    "recommended_days": "3 Days",
+    "estimated_one_way_toll_inr": 420,
+    "estimated_budget_inr": "₹5,500 - ₹13,000",
+    "best_time": "October to March",
+    "pitstops": [
+      "Chiloda",
+      "Himmatnagar",
+      "Shamlaji Temple",
+      "Ratanpur Border",
+      "Rishabhdeo"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/ahmedabad-to-udaipur"
+  },
+  {
+    "slug": "delhi-to-jaipur",
+    "origin": "Delhi",
+    "destination": "Jaipur",
+    "distance_km": 270,
+    "drive_hours": "4 - 5 Hours",
+    "highway": "NE 4 Delhi-Mumbai Expressway (Dausa Spur) / NH 48",
+    "recommended_days": "2 - 3 Days",
+    "estimated_one_way_toll_inr": 680,
+    "estimated_budget_inr": "₹5,000 - ₹12,000",
+    "best_time": "October to March",
+    "pitstops": [
+      "Sohna",
+      "Dausa Wayside Amenities",
+      "Neemrana Fort (NH 48)",
+      "Behror",
+      "Shahpura"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/delhi-to-jaipur"
+  },
+  {
+    "slug": "pune-to-goa",
+    "origin": "Pune",
+    "destination": "Goa",
+    "distance_km": 450,
+    "drive_hours": "8 - 9.5 Hours",
+    "highway": "NH 48 via Satara, Kolhapur & Anmod / Amboli Ghat",
+    "recommended_days": "4 Days",
+    "estimated_one_way_toll_inr": 790,
+    "estimated_budget_inr": "₹7,500 - ₹16,000",
+    "best_time": "October to March",
+    "pitstops": [
+      "Satara",
+      "Karad",
+      "Kolhapur",
+      "Nipani",
+      "Amboli Viewpoint"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/pune-to-goa"
+  },
+  {
+    "slug": "delhi-to-rishikesh",
+    "origin": "Delhi",
+    "destination": "Rishikesh",
+    "distance_km": 245,
+    "drive_hours": "4.5 - 5.5 Hours",
+    "highway": "Delhi-Meerut Expressway (NE 3) & NH 334 via Haridwar",
+    "recommended_days": "2 - 3 Days",
+    "estimated_one_way_toll_inr": 430,
+    "estimated_budget_inr": "₹4,500 - ₹11,000",
+    "best_time": "September to April",
+    "pitstops": [
+      "Meerut Bypass",
+      "Khatauli Cheetal Grand",
+      "Muzaffarnagar",
+      "Roorkee",
+      "Haridwar"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/delhi-to-rishikesh"
+  },
+  {
+    "slug": "chennai-to-pondicherry",
+    "origin": "Chennai",
+    "destination": "Pondicherry",
+    "distance_km": 155,
+    "drive_hours": "3 - 3.5 Hours",
+    "highway": "East Coast Road (ECR / SH 49) along the Bay of Bengal",
+    "recommended_days": "2 - 3 Days",
+    "estimated_one_way_toll_inr": 180,
+    "estimated_budget_inr": "₹3,500 - ₹9,000",
+    "best_time": "October to March",
+    "pitstops": [
+      "Kovalam Beach",
+      "Mahabalipuram Shore Temple",
+      "Mudaliarkuppam Boat House",
+      "Marakkanam",
+      "Auroville"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/chennai-to-pondicherry"
+  },
+  {
+    "slug": "bengaluru-to-ooty",
+    "origin": "Bengaluru",
+    "destination": "Ooty",
+    "distance_km": 275,
+    "drive_hours": "6 - 7 Hours",
+    "highway": "NH 275 Mysuru Expressway & NH 766 via Bandipur & Masinagudi (36 Hairpin Bends)",
+    "recommended_days": "3 Days",
+    "estimated_one_way_toll_inr": 490,
+    "estimated_budget_inr": "₹6,500 - ₹14,500",
+    "best_time": "October to June",
+    "pitstops": [
+      "Maddur",
+      "Mysuru",
+      "Gundlupet Sunflower Fields",
+      "Bandipur Tiger Reserve",
+      "Mudumalai / Gudalur"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/bengaluru-to-ooty"
+  },
+  {
+    "slug": "mumbai-to-lonavala",
+    "origin": "Mumbai",
+    "destination": "Lonavala",
+    "distance_km": 85,
+    "drive_hours": "2 Hours",
+    "highway": "Yashwantrao Chavan Mumbai-Pune Expressway",
+    "recommended_days": "1 - 2 Days",
+    "estimated_one_way_toll_inr": 320,
+    "estimated_budget_inr": "₹3,000 - ₹8,000",
+    "best_time": "June to February (Monsoon & Winter)",
+    "pitstops": [
+      "Khalapur Food Mall",
+      "Khopoli",
+      "Khandala Ghats",
+      "Tiger Point",
+      "Bhushi Dam"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/mumbai-to-lonavala"
+  },
+  {
+    "slug": "delhi-to-leh-ladakh",
+    "origin": "Delhi",
+    "destination": "Leh Ladakh",
+    "distance_km": 965,
+    "drive_hours": "2 - 3 Days (with acclimatization stops)",
+    "highway": "NH 44 & NH 3 Manali-Leh Highway via Atal Tunnel, Keylong & Sarchu",
+    "recommended_days": "7 - 9 Days",
+    "estimated_one_way_toll_inr": 1250,
+    "estimated_budget_inr": "₹24,000 - ₹45,000",
+    "best_time": "June to September",
+    "pitstops": [
+      "Manali",
+      "Atal Tunnel",
+      "Jispa",
+      "Baralacha La",
+      "Sarchu",
+      "Tanglang La"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/delhi-to-leh-ladakh"
+  },
+  {
+    "slug": "kolkata-to-darjeeling",
+    "origin": "Kolkata",
+    "destination": "Darjeeling",
+    "distance_km": 620,
+    "drive_hours": "12 - 14 Hours",
+    "highway": "NH 12 via Krishnanagar, Malda, Siliguri & Rohini Hill Road",
+    "recommended_days": "4 - 5 Days",
+    "estimated_one_way_toll_inr": 920,
+    "estimated_budget_inr": "₹10,500 - ₹22,000",
+    "best_time": "March to May & October to December",
+    "pitstops": [
+      "Krishnanagar",
+      "Farakka Barrage",
+      "Malda",
+      "Siliguri",
+      "Kurseong"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/kolkata-to-darjeeling"
+  },
+  {
+    "slug": "hyderabad-to-hampi",
+    "origin": "Hyderabad",
+    "destination": "Hampi",
+    "distance_km": 375,
+    "drive_hours": "7 - 8 Hours",
+    "highway": "NH 167 via Jadcherla, Raichur & Gangavathi",
+    "recommended_days": "3 Days",
+    "estimated_one_way_toll_inr": 410,
+    "estimated_budget_inr": "₹6,000 - ₹13,500",
+    "best_time": "October to February",
+    "pitstops": [
+      "Jadcherla",
+      "Mahabubnagar",
+      "Raichur",
+      "Sindhanur",
+      "Gangavathi"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/hyderabad-to-hampi"
+  },
+  {
+    "slug": "hyderabad-to-goa",
+    "origin": "Hyderabad",
+    "destination": "Goa",
+    "distance_km": 660,
+    "drive_hours": "12 - 13.5 Hours",
+    "highway": "NH 65 & NH 167 via Zaheerabad, Kalaburagi, Belagavi & Chorla Ghat",
+    "recommended_days": "4 - 5 Days",
+    "estimated_one_way_toll_inr": 980,
+    "estimated_budget_inr": "₹10,000 - ₹20,000",
+    "best_time": "October to March",
+    "pitstops": [
+      "Zaheerabad",
+      "Kalaburagi",
+      "Vijayapura",
+      "Belagavi",
+      "Chorla Ghat"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/hyderabad-to-goa"
+  },
+  {
+    "slug": "mumbai-to-udaipur",
+    "origin": "Mumbai",
+    "destination": "Udaipur",
+    "distance_km": 760,
+    "drive_hours": "12 - 13.5 Hours",
+    "highway": "NH 48 via Surat, Vadodara, Ahmedabad & Shamlaji",
+    "recommended_days": "4 - 5 Days",
+    "estimated_one_way_toll_inr": 1380,
+    "estimated_budget_inr": "₹11,000 - ₹24,000",
+    "best_time": "October to March",
+    "pitstops": [
+      "Charoti",
+      "Bharuch",
+      "Vadodara",
+      "Himmatnagar",
+      "Shamlaji"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/mumbai-to-udaipur"
+  },
+  {
+    "slug": "vadodara-to-mount-abu",
+    "origin": "Vadodara",
+    "destination": "Mount Abu",
+    "distance_km": 330,
+    "drive_hours": "6 - 6.5 Hours",
+    "highway": "NE 1 Ahmedabad-Vadodara Expressway & NH 27 via Mehsana & Palanpur",
+    "recommended_days": "2 - 3 Days",
+    "estimated_one_way_toll_inr": 540,
+    "estimated_budget_inr": "₹5,000 - ₹11,500",
+    "best_time": "October to March & July to September",
+    "pitstops": [
+      "Anand",
+      "Ahmedabad Ring Road",
+      "Mehsana",
+      "Palanpur",
+      "Abu Road"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/vadodara-to-mount-abu"
+  },
+  {
+    "slug": "vadodara-to-udaipur",
+    "origin": "Vadodara",
+    "destination": "Udaipur",
+    "distance_km": 355,
+    "drive_hours": "5.5 - 6.5 Hours",
+    "highway": "NE 1 & NH 48 via Halol/Godhra or Ahmedabad-Himmatnagar",
+    "recommended_days": "3 Days",
+    "estimated_one_way_toll_inr": 590,
+    "estimated_budget_inr": "₹5,500 - ₹12,500",
+    "best_time": "October to March",
+    "pitstops": [
+      "Anand",
+      "Ahmedabad Ring Road",
+      "Himmatnagar",
+      "Shamlaji",
+      "Rishabhdeo"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/vadodara-to-udaipur"
+  },
+  {
+    "slug": "pune-to-mahabaleshwar",
+    "origin": "Pune",
+    "destination": "Mahabaleshwar",
+    "distance_km": 120,
+    "drive_hours": "3 - 3.5 Hours",
+    "highway": "NH 48 via Wai & Pasarni Ghat",
+    "recommended_days": "2 Days",
+    "estimated_one_way_toll_inr": 210,
+    "estimated_budget_inr": "₹3,500 - ₹9,000",
+    "best_time": "October to June (Strawberry Season: Dec–Mar)",
+    "pitstops": [
+      "Khed Shivapur",
+      "Wai Dholya Ganpati",
+      "Pasarni Ghat",
+      "Panchgani Table Land",
+      "Mapro Garden"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/pune-to-mahabaleshwar"
+  },
+  {
+    "slug": "bengaluru-to-pondicherry",
+    "origin": "Bengaluru",
+    "destination": "Pondicherry",
+    "distance_km": 315,
+    "drive_hours": "6 - 6.5 Hours",
+    "highway": "NH 44 & NH 77 via Hosur, Krishnagiri & Tiruvannamalai",
+    "recommended_days": "3 Days",
+    "estimated_one_way_toll_inr": 460,
+    "estimated_budget_inr": "₹6,000 - ₹13,500",
+    "best_time": "October to March",
+    "pitstops": [
+      "Hosur",
+      "Krishnagiri",
+      "Tiruvannamalai",
+      "Gingee Fort",
+      "Tindivanam"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/bengaluru-to-pondicherry"
+  },
+  {
+    "slug": "bengaluru-to-chikmagalur",
+    "origin": "Bengaluru",
+    "destination": "Chikmagalur",
+    "distance_km": 245,
+    "drive_hours": "4.5 - 5.5 Hours",
+    "highway": "NH 75 via Kunigal, Hassan & Belur",
+    "recommended_days": "2 - 3 Days",
+    "estimated_one_way_toll_inr": 360,
+    "estimated_budget_inr": "₹5,500 - ₹12,500",
+    "best_time": "September to March",
+    "pitstops": [
+      "Kunigal",
+      "Yediyur",
+      "Hassan",
+      "Belur Chennakeshava Temple",
+      "Aldur"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/bengaluru-to-chikmagalur"
+  },
+  {
+    "slug": "delhi-to-agra",
+    "origin": "Delhi",
+    "destination": "Agra",
+    "distance_km": 235,
+    "drive_hours": "3.5 - 4 Hours",
+    "highway": "Yamuna Expressway (6-Lane Access-Controlled)",
+    "recommended_days": "1 - 2 Days",
+    "estimated_one_way_toll_inr": 620,
+    "estimated_budget_inr": "₹4,000 - ₹10,000",
+    "best_time": "October to March",
+    "pitstops": [
+      "Noida Zero Point",
+      "Jewar Toll Plaza",
+      "Mathura Exit",
+      "Mehtab Bagh"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/delhi-to-agra"
+  },
+  {
+    "slug": "delhi-to-shimla",
+    "origin": "Delhi",
+    "destination": "Shimla",
+    "distance_km": 345,
+    "drive_hours": "7 - 8 Hours",
+    "highway": "NH 44 & NH 5 Himalayan Expressway via Chandigarh & Solan",
+    "recommended_days": "3 Days",
+    "estimated_one_way_toll_inr": 680,
+    "estimated_budget_inr": "₹7,000 - ₹15,000",
+    "best_time": "March to June & December to February",
+    "pitstops": [
+      "Murthal",
+      "Ambala",
+      "Pinjore",
+      "Dharampur Giani Da Dhaba",
+      "Solan"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/delhi-to-shimla"
+  },
+  {
+    "slug": "chennai-to-ooty",
+    "origin": "Chennai",
+    "destination": "Ooty",
+    "distance_km": 555,
+    "drive_hours": "10 - 11 Hours",
+    "highway": "NH 48 & NH 544 via Vellore, Salem, Avinashi & Mettupalayam",
+    "recommended_days": "4 Days",
+    "estimated_one_way_toll_inr": 890,
+    "estimated_budget_inr": "₹9,000 - ₹19,000",
+    "best_time": "October to June",
+    "pitstops": [
+      "Vellore",
+      "Krishnagiri",
+      "Salem",
+      "Avinashi",
+      "Mettupalayam",
+      "Coonoor"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/chennai-to-ooty"
+  },
+  {
+    "slug": "jaipur-to-jaisalmer",
+    "origin": "Jaipur",
+    "destination": "Jaisalmer",
+    "distance_km": 560,
+    "drive_hours": "9 - 10 Hours",
+    "highway": "NH 48 & NH 62 / NH 11 via Ajmer, Jodhpur & Pokhran",
+    "recommended_days": "4 Days",
+    "estimated_one_way_toll_inr": 720,
+    "estimated_budget_inr": "₹8,500 - ₹18,500",
+    "best_time": "October to March",
+    "pitstops": [
+      "Kishangarh",
+      "Ajmer",
+      "Jodhpur",
+      "Pokhran",
+      "War Memorial"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/jaipur-to-jaisalmer"
+  },
+  {
+    "slug": "mumbai-to-mahabaleshwar",
+    "origin": "Mumbai",
+    "destination": "Mahabaleshwar",
+    "distance_km": 263,
+    "drive_hours": "5.5 - 6.5 Hours",
+    "highway": "Mumbai-Pune Expressway & NH 48 via Wai & Panchgani",
+    "recommended_days": "2 - 3 Days",
+    "estimated_one_way_toll_inr": 495,
+    "estimated_budget_inr": "₹6,000 - ₹14,000",
+    "best_time": "October to June",
+    "pitstops": [
+      "Khalapur Food Mall",
+      "Pune Bypass",
+      "Wai",
+      "Mapro Garden Panchgani",
+      "Table Land"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/mumbai-to-mahabaleshwar"
+  },
+  {
+    "slug": "mumbai-to-alibaug",
+    "origin": "Mumbai",
+    "destination": "Alibaug",
+    "distance_km": 96,
+    "drive_hours": "2.5 - 3 Hours",
+    "highway": "Atal Setu (MTHL) & NH 66 via Chirner & Wadkhal",
+    "recommended_days": "1 - 2 Days",
+    "estimated_one_way_toll_inr": 320,
+    "estimated_budget_inr": "₹3,500 - ₹9,500",
+    "best_time": "November to March",
+    "pitstops": [
+      "Atal Setu Viewpoint",
+      "Karnala Bird Sanctuary",
+      "Wadkhal Naka",
+      "Kihim Beach"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/mumbai-to-alibaug"
+  },
+  {
+    "slug": "pune-to-lonavala",
+    "origin": "Pune",
+    "destination": "Lonavala",
+    "distance_km": 67,
+    "drive_hours": "1.5 - 2 Hours",
+    "highway": "Mumbai-Pune Expressway (NH 48)",
+    "recommended_days": "1 - 2 Days",
+    "estimated_one_way_toll_inr": 240,
+    "estimated_budget_inr": "₹2,500 - ₹7,500",
+    "best_time": "June to February",
+    "pitstops": [
+      "Talegaon Toll Plaza",
+      "Karla Caves Exit",
+      "Bhushi Dam",
+      "Tiger Point"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/pune-to-lonavala"
+  },
+  {
+    "slug": "pune-to-hampi",
+    "origin": "Pune",
+    "destination": "Hampi",
+    "distance_km": 565,
+    "drive_hours": "9.5 - 11 Hours",
+    "highway": "NH 65 & NH 50 via Solapur & Vijayapura (Bijapur)",
+    "recommended_days": "4 Days",
+    "estimated_one_way_toll_inr": 790,
+    "estimated_budget_inr": "₹8,500 - ₹18,000",
+    "best_time": "October to February",
+    "pitstops": [
+      "Indapur",
+      "Solapur",
+      "Gol Gumbaz Vijayapura",
+      "Almatti Dam",
+      "Ilkal"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/pune-to-hampi"
+  },
+  {
+    "slug": "delhi-to-mussoorie",
+    "origin": "Delhi",
+    "destination": "Mussoorie",
+    "distance_km": 290,
+    "drive_hours": "6 - 7 Hours",
+    "highway": "Delhi-Dehradun Expressway / NH 334 via Meerut & Roorkee",
+    "recommended_days": "3 Days",
+    "estimated_one_way_toll_inr": 580,
+    "estimated_budget_inr": "₹7,000 - ₹15,500",
+    "best_time": "March to June & October to February",
+    "pitstops": [
+      "Cheetal Grand Khatauli",
+      "Roorkee",
+      "Dehradun",
+      "Maggi Point",
+      "Landour Char Dukan"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/delhi-to-mussoorie"
+  },
+  {
+    "slug": "delhi-to-nainital",
+    "origin": "Delhi",
+    "destination": "Nainital",
+    "distance_km": 305,
+    "drive_hours": "6.5 - 7.5 Hours",
+    "highway": "NH 9 via Hapur, Moradabad, Rampur & Haldwani",
+    "recommended_days": "3 Days",
+    "estimated_one_way_toll_inr": 560,
+    "estimated_budget_inr": "₹6,500 - ₹14,500",
+    "best_time": "March to June & October to January",
+    "pitstops": [
+      "Gajraula Haveli",
+      "Moradabad Bypass",
+      "Kaladhungi",
+      "Kathgodam",
+      "Bhimtal"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/delhi-to-nainital"
+  },
+  {
+    "slug": "delhi-to-jim-corbett",
+    "origin": "Delhi",
+    "destination": "Jim Corbett National Park",
+    "distance_km": 245,
+    "drive_hours": "5 - 5.5 Hours",
+    "highway": "NH 9 via Gajraula, Moradabad & Kashipur to Ramnagar",
+    "recommended_days": "2 - 3 Days",
+    "estimated_one_way_toll_inr": 440,
+    "estimated_budget_inr": "₹7,500 - ₹18,000",
+    "best_time": "November to June",
+    "pitstops": [
+      "Hapur",
+      "Gajraula Food Court",
+      "Moradabad",
+      "Kashipur",
+      "Garjia Devi Temple"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/delhi-to-jim-corbett"
+  },
+  {
+    "slug": "delhi-to-kasol",
+    "origin": "Delhi",
+    "destination": "Kasol (Parvati Valley)",
+    "distance_km": 515,
+    "drive_hours": "11 - 12 Hours",
+    "highway": "NH 44 & Kiratpur-Manali Expressway via Bhuntar",
+    "recommended_days": "4 Days",
+    "estimated_one_way_toll_inr": 1120,
+    "estimated_budget_inr": "₹8,000 - ₹16,500",
+    "best_time": "March to June & September to November",
+    "pitstops": [
+      "Murthal",
+      "Chandigarh",
+      "Swarghat",
+      "Mandi",
+      "Bhuntar Bridge"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/delhi-to-kasol"
+  },
+  {
+    "slug": "delhi-to-jaisalmer",
+    "origin": "Delhi",
+    "destination": "Jaisalmer",
+    "distance_km": 785,
+    "drive_hours": "13 - 14 Hours",
+    "highway": "NH 48, Jaipur Ring Road & NH 11 via Jodhpur & Pokhran",
+    "recommended_days": "4 - 5 Days",
+    "estimated_one_way_toll_inr": 1190,
+    "estimated_budget_inr": "₹11,000 - ₹23,000",
+    "best_time": "October to March",
+    "pitstops": [
+      "Neemrana",
+      "Jaipur Bypass",
+      "Jodhpur",
+      "Pokhran",
+      "Gadisar Lake"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/delhi-to-jaisalmer"
+  },
+  {
+    "slug": "delhi-to-spiti-valley",
+    "origin": "Delhi",
+    "destination": "Spiti Valley (Kaza)",
+    "distance_km": 725,
+    "drive_hours": "16 - 18 Hours (2 Days)",
+    "highway": "NH 5 Hindustan-Tibet Highway via Shimla, Rampur, Reckong Peo & Nako",
+    "recommended_days": "7 - 8 Days",
+    "estimated_one_way_toll_inr": 780,
+    "estimated_budget_inr": "₹18,000 - ₹34,000",
+    "best_time": "May to October (Shimla route open year-round)",
+    "pitstops": [
+      "Shimla",
+      "Narkanda",
+      "Kalpa",
+      "Nako Lake",
+      "Tabo Monastery",
+      "Kaza"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/delhi-to-spiti-valley"
+  },
+  {
+    "slug": "delhi-to-udaipur",
+    "origin": "Delhi",
+    "destination": "Udaipur",
+    "distance_km": 660,
+    "drive_hours": "10 - 11 Hours",
+    "highway": "NE 4 Delhi-Mumbai Expressway & NH 48 via Jaipur & Chittorgarh",
+    "recommended_days": "4 Days",
+    "estimated_one_way_toll_inr": 1150,
+    "estimated_budget_inr": "₹9,500 - ₹21,000",
+    "best_time": "October to March",
+    "pitstops": [
+      "Sohna Expressway Plaza",
+      "Dausa",
+      "Kishangarh Marble Dumping Yard",
+      "Chittorgarh Fort",
+      "Nathdwara"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/delhi-to-udaipur"
+  },
+  {
+    "slug": "bengaluru-to-munnar",
+    "origin": "Bengaluru",
+    "destination": "Munnar",
+    "distance_km": 475,
+    "drive_hours": "9 - 10 Hours",
+    "highway": "NH 44 & NH 85 via Hosur, Salem, Avinashi & Udumalpet (Chinnar Wildlife Route)",
+    "recommended_days": "4 Days",
+    "estimated_one_way_toll_inr": 710,
+    "estimated_budget_inr": "₹9,000 - ₹19,000",
+    "best_time": "September to March",
+    "pitstops": [
+      "Krishnagiri",
+      "Salem",
+      "Udumalpet",
+      "Chinnar Sanctuary",
+      "Marayoor Sandalwood Forest"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/bengaluru-to-munnar"
+  },
+  {
+    "slug": "bengaluru-to-hampi",
+    "origin": "Bengaluru",
+    "destination": "Hampi",
+    "distance_km": 340,
+    "drive_hours": "5.5 - 6.5 Hours",
+    "highway": "NH 48 & NH 50 via Tumakuru, Chitradurga & Hospet",
+    "recommended_days": "3 Days",
+    "estimated_one_way_toll_inr": 530,
+    "estimated_budget_inr": "₹6,500 - ₹14,500",
+    "best_time": "October to February",
+    "pitstops": [
+      "Tumakuru",
+      "Sira Kamat Upachar",
+      "Chitradurga Windmills",
+      "Tungabhadra Dam"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/bengaluru-to-hampi"
+  },
+  {
+    "slug": "bengaluru-to-wayanad",
+    "origin": "Bengaluru",
+    "destination": "Wayanad",
+    "distance_km": 280,
+    "drive_hours": "6 - 7 Hours",
+    "highway": "Bengaluru-Mysuru Expressway & NH 766 via Bandipur / Muthanga Forest",
+    "recommended_days": "3 Days",
+    "estimated_one_way_toll_inr": 490,
+    "estimated_budget_inr": "₹6,500 - ₹15,000",
+    "best_time": "October to May",
+    "pitstops": [
+      "Bidadi",
+      "Mysuru Ring Road",
+      "Gundlupet Sunflower Fields",
+      "Bandipur Forest Gate",
+      "Sulthan Bathery"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/bengaluru-to-wayanad"
+  },
+  {
+    "slug": "bengaluru-to-gokarna",
+    "origin": "Bengaluru",
+    "destination": "Gokarna",
+    "distance_km": 490,
+    "drive_hours": "8.5 - 9.5 Hours",
+    "highway": "NH 48 via Chitradurga, Hubballi / Haveri & Yellapur Ghat",
+    "recommended_days": "3 - 4 Days",
+    "estimated_one_way_toll_inr": 680,
+    "estimated_budget_inr": "₹7,000 - ₹15,000",
+    "best_time": "October to March",
+    "pitstops": [
+      "Tumakuru",
+      "Davangere Benne Dosa",
+      "Haveri",
+      "Yellapur Forest",
+      "Mirjan Fort"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/bengaluru-to-gokarna"
+  },
+  {
+    "slug": "bengaluru-to-goa",
+    "origin": "Bengaluru",
+    "destination": "Goa",
+    "distance_km": 560,
+    "drive_hours": "9.5 - 11 Hours",
+    "highway": "NH 48 via Hubballi & Anmod Ghat / Karwar Coastal Route",
+    "recommended_days": "4 - 5 Days",
+    "estimated_one_way_toll_inr": 840,
+    "estimated_budget_inr": "₹9,000 - ₹20,000",
+    "best_time": "October to March",
+    "pitstops": [
+      "Tumakuru",
+      "Davangere",
+      "Hubballi",
+      "Yellapur / Dandeli",
+      "Karwar Beach"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/bengaluru-to-goa"
+  },
+  {
+    "slug": "chennai-to-kodaikanal",
+    "origin": "Chennai",
+    "destination": "Kodaikanal",
+    "distance_km": 525,
+    "drive_hours": "9 - 10 Hours",
+    "highway": "NH 38 & NH 45 via Villupuram, Trichy & Dindigul (Batlagundu Ghat)",
+    "recommended_days": "3 - 4 Days",
+    "estimated_one_way_toll_inr": 790,
+    "estimated_budget_inr": "₹8,500 - ₹17,500",
+    "best_time": "October to June",
+    "pitstops": [
+      "Tindivanam",
+      "Ulundurpet",
+      "Trichy Bypass",
+      "Dindigul Thalappakatti Biryani",
+      "Silver Cascade Falls"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/chennai-to-kodaikanal"
+  },
+  {
+    "slug": "hyderabad-to-coorg",
+    "origin": "Hyderabad",
+    "destination": "Coorg",
+    "distance_km": 760,
+    "drive_hours": "12.5 - 14 Hours",
+    "highway": "NH 44 via Kurnool, Anantapur & Bengaluru-Mysuru Expressway",
+    "recommended_days": "4 - 5 Days",
+    "estimated_one_way_toll_inr": 1180,
+    "estimated_budget_inr": "₹11,000 - ₹23,000",
+    "best_time": "October to March",
+    "pitstops": [
+      "Kurnool",
+      "Anantapur",
+      "Devanahalli STRR",
+      "Mysuru",
+      "Bylakuppe Golden Temple"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/hyderabad-to-coorg"
+  },
+  {
+    "slug": "ahmedabad-to-mount-abu",
+    "origin": "Ahmedabad",
+    "destination": "Mount Abu",
+    "distance_km": 225,
+    "drive_hours": "4 - 4.5 Hours",
+    "highway": "NH 48 / SH 41 via Mehsana, Palanpur & Abu Road",
+    "recommended_days": "2 - 3 Days",
+    "estimated_one_way_toll_inr": 310,
+    "estimated_budget_inr": "₹4,500 - ₹11,000",
+    "best_time": "October to March & Monsoon (July - September)",
+    "pitstops": [
+      "Mehsana",
+      "Unjha",
+      "Palanpur",
+      "Abu Road",
+      "Trevor’s Tank"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/ahmedabad-to-mount-abu"
+  },
+  {
+    "slug": "kochi-to-munnar",
+    "origin": "Kochi",
+    "destination": "Munnar",
+    "distance_km": 130,
+    "drive_hours": "3.5 - 4 Hours",
+    "highway": "NH 85 (Kochi-Dhanushkodi Highway) via Kothamangalam & Adimali",
+    "recommended_days": "3 Days",
+    "estimated_one_way_toll_inr": 120,
+    "estimated_budget_inr": "₹5,500 - ₹13,000",
+    "best_time": "September to March",
+    "pitstops": [
+      "Perumbavoor",
+      "Kothamangalam",
+      "Neriamangalam Bridge",
+      "Cheeyappara Waterfalls",
+      "Valara Falls"
+    ],
+    "interactive_guide_url": "https://trip-verse.com/road-trip/kochi-to-munnar"
+  }
+]
