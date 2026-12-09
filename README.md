@@ -1,22 +1,19 @@
-# India Highway Road Trips Open Dataset (44 Corridors — 2026)
+# India & Global Road Trips Open Dataset (60 Corridors — 2026)
 
-Open MIT-licensed JSON & CSV dataset covering **44 popular Indian highway road trip corridors** — including distances (km), drive times, national highway / expressway corridors, estimated one-way FASTag tolls (INR), top pitstops, and best driving seasons.
+Open MIT-licensed JSON & CSV dataset covering **60 iconic Indian & global highway road trip corridors** (India, USA, Europe, UAE, Japan, Australia, New Zealand & Canada) — including distances (km), drive times, highways, estimated tolls, top pitstops, and best driving seasons.
 
 Maintained by **[TripVerse](https://trip-verse.com/)** — the free **[AI Trip Planner & Road Trip Engine](https://trip-verse.com/ai-trip-planner)**.
 
 ## Free Interactive Tools Using This Dataset
-- ⛽ **[Indian Highway Fuel, EV & FASTag Toll Split Calculator](https://trip-verse.com/tools/fuel-toll-calculator)** — Calculate petrol, diesel, CNG, or EV charging + tolls and split per traveler
-- 🚗 **[Interactive Road Trip Corridor Hub](https://trip-verse.com/road-trip-planner)** — Filter routes by origin city
-- 🧭 **[Community Cloneable Trips Gallery](https://trip-verse.com/discover)** — Clone multi-day itineraries & export 9:16 Story cards
+- 🗺️ **[Multi-City Route & Distance Optimizer (TSP)](https://trip-verse.com/tools/multi-city-route-planner)** — Optimize up to 8 cities into the shortest driving sequence with 1-click Google Maps launch
+- ⛽ **[Indian Highway Fuel, EV & FASTag Toll Split Calculator](https://trip-verse.com/tools/fuel-toll-calculator)** — Petrol, diesel, CNG, or EV charging + tolls split per traveler
+- 🚗 **[Interactive Road Trip Corridor Hub](https://trip-verse.com/road-trip-planner)**
+- 🧭 **[Community Cloneable Trips Gallery](https://trip-verse.com/discover)** — Clone multi-day itineraries & export 9:16 Story cards or Google My Maps `.kml`
 - ⚖️ **[7 Best Free AI Trip Planners Compared (2026)](https://trip-verse.com/best-ai-trip-planners)**
 
-## Files Included
-- `india-road-trips.json` — Structured JSON array of all 44 corridors
-- `india-road-trips.csv` — Spreadsheet / Pandas-ready CSV dataset
+## Corridor Directory (60 Routes)
 
-## Corridor Directory (44 Indian Road Trips)
-
-| Route & Interactive Fuel Split | Distance | Drive Time | Est. 1-Way Toll | Best Season | Top Pitstops |
+| Route & Interactive Guide | Distance | Drive Time | Est. 1-Way Toll | Best Season | Top Pitstops |
 |---|---:|---|---:|---|---|
 | [Mumbai → Goa](https://trip-verse.com/road-trip/mumbai-to-goa) | 590 km | 10 - 12 Hours | ₹1050 | October to March | Lonavala, Satara, Kolhapur |
 | [Delhi → Manali](https://trip-verse.com/road-trip/delhi-to-manali) | 535 km | 11 - 13 Hours | ₹1180 | March to June & December to February (Snow) | Murthal Dhabas, Chandigarh, Bilaspur |
@@ -62,6 +59,22 @@ Maintained by **[TripVerse](https://trip-verse.com/)** — the free **[AI Trip P
 | [Hyderabad → Coorg](https://trip-verse.com/road-trip/hyderabad-to-coorg) | 760 km | 12.5 - 14 Hours | ₹1180 | October to March | Kurnool, Anantapur, Devanahalli STRR |
 | [Ahmedabad → Mount Abu](https://trip-verse.com/road-trip/ahmedabad-to-mount-abu) | 225 km | 4 - 4.5 Hours | ₹310 | October to March & Monsoon (July - September) | Mehsana, Unjha, Palanpur |
 | [Kochi → Munnar](https://trip-verse.com/road-trip/kochi-to-munnar) | 130 km | 3.5 - 4 Hours | ₹120 | September to March | Perumbavoor, Kothamangalam, Neriamangalam Bridge |
+| [Los Angeles → San Francisco](https://trip-verse.com/road-trip/los-angeles-to-san-francisco) | 705 km | 8.5 - 10 Hours (or 3 Days Scenic) | ₹750 | April to October | Malibu Pier, Santa Barbara, Solvang |
+| [Las Vegas → Grand Canyon (South Rim)](https://trip-verse.com/road-trip/las-vegas-to-grand-canyon) | 445 km | 4.5 - 5 Hours | ₹0 | March to May & September to November | Hoover Dam Bypass Bridge, Kingman Route 66 Museum, Seligman Classic Diners |
+| [Miami → Key West](https://trip-verse.com/road-trip/miami-to-key-west) | 265 km | 3.5 - 4.5 Hours | ₹450 | December to May | Key Largo John Pennekamp Park, Islamorada Robbie’s Tarpon Feeding, Seven Mile Bridge |
+| [San Francisco → Yosemite National Park](https://trip-verse.com/road-trip/san-francisco-to-yosemite) | 305 km | 4 - 4.5 Hours | ₹680 | May to October (Peak Waterfalls in May–June) | Bay Bridge, Oakdale Cowboy Capital, Groveland Iron Door Saloon |
+| [New York City → Niagara Falls](https://trip-verse.com/road-trip/new-york-to-niagara-falls) | 655 km | 6.5 - 7.5 Hours | ₹1950 | May to October | Delaware Water Gap, Watkins Glen State Park Gorge, Seneca Lake Wineries |
+| [Reykjavik → Iceland Ring Road (Route 1)](https://trip-verse.com/road-trip/iceland-ring-road) | 1332 km | 18 - 22 Hours (7-Day Loop) | ₹1200 | June to September (Midnight Sun) & Oct–Mar (Northern Lights) | Seljalandsfoss & Skogafoss, Vik Black Sand Beach, Jokulsarlon Glacier Lagoon |
+| [Zurich → Interlaken & Lauterbrunnen](https://trip-verse.com/road-trip/zurich-to-interlaken) | 125 km | 2 - 2.5 Hours | ₹3600 | May to October (Alps Hiking) & Dec–Mar (Ski) | Lucerne Chapel Bridge, Lake Lungern Turquoise Viewpoint, Brienz Woodcarving Lakefront |
+| [Naples → Amalfi Coast (Positano & Ravello)](https://trip-verse.com/road-trip/naples-to-amalfi-coast) | 75 km | 2 - 2.5 Hours | ₹420 | April to June & September to October | Pompeii Archaeological Park, Sorrento Lemon Groves, Positano Vertical Village |
+| [Paris → Nice (French Riviera)](https://trip-verse.com/road-trip/paris-to-nice) | 930 km | 9 - 10 Hours (or 3 Days via Lyon & Provence) | ₹7200 | May to September | Fontainebleau, Beaune Burgundy Vineyards, Lyon Old Town |
+| [Barcelona → Madrid](https://trip-verse.com/road-trip/barcelona-to-madrid) | 620 km | 6 - 6.5 Hours | ₹0 | April to June & September to November | Montserrat Monastery, Lleida, Zaragoza Basilica del Pilar |
+| [London → Edinburgh](https://trip-verse.com/road-trip/london-to-edinburgh) | 650 km | 7.5 - 8.5 Hours (2 Days Scenic) | ₹0 | May to September | Cambridge Colleges, York Minster & The Shambles, Durham Cathedral |
+| [Dubai → Abu Dhabi](https://trip-verse.com/road-trip/dubai-to-abu-dhabi) | 140 km | 1.5 Hours | ₹360 | November to March | Last Exit Food Truck Park, Yas Island (Ferrari World), Saadiyat Island Louvre |
+| [Tokyo → Kyoto (via Mt. Fuji & Hakone)](https://trip-verse.com/road-trip/tokyo-to-kyoto) | 460 km | 5.5 - 6.5 Hours (2-3 Days Scenic) | ₹7400 | March to May (Sakura) & October to November (Autumn) | Hakone Open-Air Museum, Lake Kawaguchiko Mt. Fuji View, Shizuoka Tea Fields |
+| [Melbourne → Great Ocean Road (Twelve Apostles)](https://trip-verse.com/road-trip/melbourne-to-great-ocean-road) | 280 km | 4.5 - 5.5 Hours (2 Days Recommended) | ₹0 | October to April | Torquay Bells Beach, Memorial Arch, Lorne & Kennett River Koalas |
+| [Queenstown → Milford Sound (Fiordland)](https://trip-verse.com/road-trip/queenstown-to-milford-sound) | 288 km | 3.5 - 4.5 Hours Each Way | ₹0 | November to April | Lake Wakatipu Devil’s Staircase, Te Anau Lakeside Bakery, Eglinton Valley |
+| [Vancouver → Banff National Park (Canadian Rockies)](https://trip-verse.com/road-trip/vancouver-to-banff) | 850 km | 9.5 - 11 Hours (3 Days Recommended) | ₹0 | June to September (Turquoise Lakes) & Dec–Mar (Ski) | Bridal Veil Falls BC, Kelowna Okanagan Vineyards, Revelstoke Mountain |
 
 ## License
 MIT License — free for developers, travel researchers, maps apps, and bloggers (attribution to [TripVerse](https://trip-verse.com/) appreciated!).
