@@ -5,10 +5,12 @@ Open MIT-licensed JSON & CSV dataset covering **60 iconic Indian & global highwa
 Maintained by **[TripVerse](https://trip-verse.com/)** — the free **[AI Trip Planner & Road Trip Engine](https://trip-verse.com/ai-trip-planner)**.
 
 ## Free Interactive Tools Using This Dataset
-- 🗺️ **[Multi-City Route & Distance Optimizer (TSP)](https://trip-verse.com/tools/multi-city-route-planner)** — Optimize up to 8 cities into the shortest driving sequence with 1-click Google Maps launch
+- ✈️🚆🚗 **[Flight vs Train vs Car Cost & Time Calculator (India)](https://trip-verse.com/tools/train-vs-flight-vs-car-calculator)** — Compare door-to-door time, group costs & CO₂ across flights, IRCTC trains & highway drives
+- 🗺️ **[Multi-City Route & Distance Optimizer (TSP)](https://trip-verse.com/tools/multi-city-route-planner)** — Optimize up to 8 cities into the shortest driving sequence with 1-click Google Maps & `.kml` launch
 - ⛽ **[Indian Highway Fuel, EV & FASTag Toll Split Calculator](https://trip-verse.com/tools/fuel-toll-calculator)** — Petrol, diesel, CNG, or EV charging + tolls split per traveler
+- 🛂 **[20 Country Visa, Forex & eSIM Checklists for Indians](https://trip-verse.com/visa-guide/thailand)** — Thailand, Dubai, Bali, Vietnam, Singapore, Japan, Schengen Europe & more
 - 🚗 **[Interactive Road Trip Corridor Hub](https://trip-verse.com/road-trip-planner)**
-- 🧭 **[Community Cloneable Trips Gallery](https://trip-verse.com/discover)** — Clone multi-day itineraries & export 9:16 Story cards or Google My Maps `.kml`
+- 🧭 **[Community Cloneable Trips Gallery](https://trip-verse.com/discover)** — Clone multi-day itineraries, vote on shared links & export 9:16 Story cards or Google My Maps `.kml`
 - ⚖️ **[7 Best Free AI Trip Planners Compared (2026)](https://trip-verse.com/best-ai-trip-planners)**
 
 ## Corridor Directory (60 Routes)
